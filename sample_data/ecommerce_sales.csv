@@ -1,0 +1,29 @@
+Order ID,Product Name,Category,Sales Amount,Quantity,Customer,Region,Order Date
+ORD-1001,Laptop Pro 15,Electronics,1450.00,1,Aarav Sharma,North,2026-01-05
+ORD-1002,Wireless Mouse,Accessories,35.50,2,Priya Patel,West,2026-01-08
+ORD-1003,Mechanical Keyboard,Accessories,120.00,1,Rohan Verma,South,2026-01-12
+ORD-1004,27-inch Monitor,Electronics,380.00,1,Neha Gupta,East,2026-01-18
+ORD-1005,USB-C Hub,Accessories,45.00,3,Kabir Nair,North,2026-01-24
+ORD-1006,Laptop Pro 15,Electronics,2900.00,2,Ananya Iyer,South,2026-02-03
+ORD-1007,Noise Cancelling Headphones,Audio,260.00,1,Vikram Singh,West,2026-02-10
+ORD-1008,Standing Desk Mat,Office,55.00,2,Meera Joshi,East,2026-02-14
+ORD-1009,27-inch Monitor,Electronics,760.00,2,Siddharth Rao,North,2026-02-19
+ORD-1010,Wireless Mouse,Accessories,71.00,4,Diya Menon,South,2026-02-25
+ORD-1011,Webcam HD,Electronics,95.00,1,Arjun Kapoor,West,2026-03-04
+ORD-1012,Laptop Pro 15,Electronics,1450.00,1,Pooja Reddy,North,2026-03-09
+ORD-1013,Ergonomic Chair,Office,420.00,1,Karan Malhotra,South,2026-03-15
+ORD-1014,Mechanical Keyboard,Accessories,240.00,2,Sneha Kulkarni,West,2026-03-21
+ORD-1015,Bluetooth Speaker,Audio,110.00,1,Rahul Das,East,2026-03-27
+ORD-1016,Laptop Pro 15,Electronics,4350.00,3,Ishaan Chatterjee,North,2026-04-02
+ORD-1017,Noise Cancelling Headphones,Audio,520.00,2,Tara Krishnan,South,2026-04-08
+ORD-1018,USB-C Hub,Accessories,90.00,6,Devansh Jain,West,2026-04-14
+ORD-1019,Ergonomic Chair,Office,840.00,2,Riya Banerjee,North,2026-04-20
+ORD-1020,27-inch Monitor,Electronics,380.00,1,Nikhil Desai,East,2026-04-26
+ORD-1021,Laptop Pro 15,Electronics,1450.00,1,Aditi Saxena,West,2026-05-03
+ORD-1022,Wireless Mouse,Accessories,35.50,2,Varun Tiwari,North,2026-05-11
+ORD-1023,Noise Cancelling Headphones,Audio,260.00,1,Kavya Nambiar,South,2026-05-17
+ORD-1024,Standing Desk Mat,Office,27.50,1,Harshvardhan Roy,East,2026-05-23
+ORD-1025,Laptop Pro 15,Electronics,2900.00,2,Simran Kaur,North,2026-06-04
+ORD-1026,27-inch Monitor,Electronics,1140.00,3,Manish Pandey,West,2026-06-12
+ORD-1027,Mechanical Keyboard,Accessories,120.00,1,Shruti Agarwal,South,2026-06-18
+ORD-1028,Webcam HD,Electronics,190.00,2,Gaurav Mishra,North,2026-06-25
