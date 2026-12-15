@@ -6,8 +6,12 @@ from typing import Any, Dict, List, Tuple
 import numpy as np
 import pandas as pd
 
+# BASE_DIR = Path(__file__).resolve().parent.parent
+# UPLOAD_DIR = BASE_DIR / "uploads"
 BASE_DIR = Path(__file__).resolve().parent.parent
-UPLOAD_DIR = BASE_DIR / "uploads"
+UPLOAD_DIR = Path(
+    os.getenv("UPLOAD_DIR", str(BASE_DIR / "uploads"))
+).resolve()
 ALLOWED_EXTENSIONS = {".csv", ".xlsx", ".xls"}
 
 

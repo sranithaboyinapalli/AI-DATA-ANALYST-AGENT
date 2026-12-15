@@ -1,22 +1,33 @@
-# Render deployment blueprint for the FastAPI backend.
-# Note on persistence: Render's free web service filesystem is ephemeral (resets on redeploy/restart).
-# For persistent SQLite + uploads in production, attach a Render Disk (mounted e.g. at /var/data)
-# and set DATABASE_URL=sqlite:////var/data/app.db, or migrate DATABASE_URL to managed PostgreSQL.
+
+# Render deployment configuration - Free backend
+
 services:
   - type: web
     name: ai-data-analyst-api
     runtime: python
+    plan: free
+
     rootDir: backend
+
     buildCommand: pip install -r requirements.txt
+
     startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+
     envVars:
       - key: GEMINI_API_KEY
         sync: false
+
       - key: GEMINI_MODEL
         value: gemini-3.5-flash-lite
+
       - key: MAX_UPLOAD_MB
         value: "20"
+
       - key: CORS_ORIGINS
         sync: false
+
       - key: DATABASE_URL
         value: sqlite:///./app.db
+
+      - key: UPLOAD_DIR
+        value: ./uploads
